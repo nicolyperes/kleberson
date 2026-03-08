@@ -1,0 +1,305 @@
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0f1720;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#0a0f15;
+}
+
+.logo{
+height:60px;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#4ade80;
+}
+
+.hero{
+height:500px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url("fundo.jpg");
+background-size:cover;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+color:#ccc;
+}
+
+.botao{
+margin-top:20px;
+padding:12px 30px;
+background:#22c55e;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+.botao:hover{
+background:#16a34a;
+}
+
+.container{
+padding:70px 10%;
+text-align:center;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.card{
+background:#111827;
+width:240px;
+border-radius:12px;
+overflow:hidden;
+transition:0.3s;
+box-shadow:0 10px 20px rgba(0,0,0,0.5);
+opacity:0;
+transform:translateY(40px);
+}
+
+.card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.card p{
+padding:15px;
+color:#ddd;
+}
+
+footer{
+background:#0a0f15;
+text-align:center;
+padding:30px;
+color:#888;
+}
+
+/* contador */
+
+.contador{
+padding:80px;
+text-align:center;
+background:#0a0f15;
+}
+
+#money{
+font-size:60px;
+color:#22c55e;
+font-weight:bold;
+}
+
+/* whatsapp */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* folhas */
+
+.folhas{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+}
+
+.folhas span{
+position:absolute;
+width:25px;
+height:25px;
+background:#22c55e;
+border-radius:50% 0 50% 50%;
+animation:folha 10s linear infinite;
+opacity:0.8;
+}
+
+.folhas span:nth-child(1){left:10%;animation-duration:8s;}
+.folhas span:nth-child(2){left:30%;animation-duration:12s;}
+.folhas span:nth-child(3){left:50%;animation-duration:9s;}
+.folhas span:nth-child(4){left:70%;animation-duration:11s;}
+.folhas span:nth-child(5){left:90%;animation-duration:13s;}
+
+@keyframes folha{
+0%{
+transform:translateY(-100px) rotate(0deg);
+}
+100%{
+transform:translateY(100vh) rotate(360deg);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="folhas">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<header>
+<img src="logo.png" class="logo">
+
+<nav>
+<a href="#">Início</a>
+<a href="#">Empresa</a>
+<a href="#">História</a>
+<a href="#">Contato</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Cannabis Solutions</h1>
+<p>Construindo um império sustentável</p>
+<a class="botao" href="#">Fale Conosco</a>
+</section>
+
+<section class="contador">
+<h2>Orçamento da Empresa</h2>
+<h1 id="money">R$ 0</h1>
+</section>
+
+<div class="container">
+
+<h2>O Começo da Jornada de Kleberson</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="crianca.jpg">
+<p>Ainda criança, Kleberson sonhava em ser o mestre do tráfico. Seus pais Guilherme e Nicoly sempre o influenciaram a começar desde cedo para o incentivar com esse seu grande sonho: ser o maior traficante do mundo.</p>
+</div>
+
+<div class="card">
+<img src="adulto.jpg">
+<p>O seu primeiro contato com o cigarro, foi aos seus 17 anos. Quando na lojinha do Seu Zé, comprou pela primeira vez, os seus prórios cigarros. Sua felicidade foi tanta que tão jovem pensou em ultrapassar Pablo Escobar.</p>
+</div>
+
+<div class="card">
+<img src="traficante.jpg">
+<p>Infelizmente, Kleberson acabou se perdendo nas drogas após se viciar demais. Ele foi encontrado por seus pais na Cracolândia. Lamentados por sua situação, seus pais o ajudaram levando-o para casa e oferecendo ajudas financeiras.</p>
+</div>
+
+<div class="card">
+<img src="chefe.jpg">
+<p>Com a ajuda dos seus pais e jogando no Tigrinho, Kleberson consquistou a sua empresa: Cannabis Solutions. A felicidade e o esforço dos funcionários são imperceptíveis, na qual recebem no mínimo R$50.000,00 e claro, cada um ganha sua lembrancinha todo fim de mês, chamado de Brisadeiro.</p>
+</div>
+
+<div class="card">
+<img src="magnata.jpg">
+<p>Hoje, sua empresa ultrapassou a marca de 100 mil empresas espalhadas pelo mundo. Kleberson finalmente conquistou o seu sonho, ultrapassar o Pablo Escobar.</p>
+</div>
+
+</div>
+
+</div>
+
+<a class="whatsapp" href="https://wa.me/5511963659605" target="_blank">
+WhatsApp
+</a>
+
+<footer>
+© 2026 Todos os direitos reservados
+</footer>
+
+<script>
+
+/* contador de dinheiro */
+
+let dinheiro = 0
+let alvo = 100000000
+
+let contador = setInterval(function(){
+
+dinheiro += 500000
+
+document.getElementById("money").innerText =
+"R$ " + dinheiro.toLocaleString("pt-BR")
+
+if(dinheiro >= alvo){
+clearInterval(contador)
+}
+
+},30)
+
+/* animação ao rolar */
+
+let cards = document.querySelectorAll(".card")
+
+window.addEventListener("scroll",function(){
+
+let alturaTela = window.innerHeight
+
+cards.forEach(function(card){
+
+let pos = card.getBoundingClientRect().top
+
+if(pos < alturaTela - 100){
+card.classList.add("show")
+}
+
+})
+
+})
+
+</script>
+
+</body>
+</html>
